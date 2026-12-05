@@ -1,0 +1,6 @@
+{
+  "name": "شركة تيسلا للأدوية — نظام متابعة المندوب",
+  "description": "تطبيق متكامل لإدارة فواتير وتحصيلات ومرتجعات ومصروفات وأرشيف مندوب شركة تيسلا للأدوية مع دعم تصوير الكشوف والعمل دون إنترنت وجاهز للتصدير كتطبيق أندرويد (APK).",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

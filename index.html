@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ar" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>شركة تيسلا للأدوية — نظام متابعة المندوب</title>
+    <meta name="description" content="تطبيق متكامل لإدارة فواتير وتحصيلات ومرتجعات ومصروفات وأرشيف مندوب شركة تيسلا للأدوية مع دعم تصوير الكشوف والعمل دون إنترنت وجاهز للتصدير كتطبيق أندرويد (APK)." />
+    <meta property="og:title" content="شركة تيسلا للأدوية — نظام متابعة المندوب" />
+    <meta property="og:description" content="تطبيق متكامل لإدارة فواتير وتحصيلات ومرتجعات ومصروفات وأرشيف مندوب شركة تيسلا للأدوية." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#dc2626" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="تيسلا للأدوية" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('tesla_pharma_theme');
+          if (saved === 'dark' || (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 dark:bg-zinc-950 text-zinc-900 dark:text-zinc-100 min-h-screen flex flex-col transition-colors duration-300 overflow-x-hidden selection:bg-red-600 selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
